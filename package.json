@@ -1,0 +1,46 @@
+{
+  "name": "sf6-input-trainer",
+  "version": "1.0.0",
+  "description": "Street Fighter 6 (街霸6) 60fps 逐帧输入引擎搓招精准度训练工具，适配 PC 键盘/Hitbox/手柄摇杆与移动端多点触控 PWA",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KevinTokisaki/sf6-input-trainer.git"
+  },
+  "keywords": [
+    "street-fighter-6",
+    "sf6",
+    "fighting-game",
+    "hitbox",
+    "socd",
+    "input-trainer",
+    "pwa"
+  ],
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:mobile": "vite --host",
+    "build": "tsc -b && vite build",
+    "build:single": "tsc -b && SINGLE_FILE=true vite build && cp dist/index.html SF6搓招训练器.html",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.2",
+    "vite-plugin-singlefile": "^2.2.0",
+    "vitest": "^3.1.2"
+  }
+}
